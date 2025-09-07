@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+    <bean class="com.edusol.Address"  id="addrId">
+        <property name="houseNo"  value="764"  />
+        <property name="city"  value="mainpuri"  />
+        <property name="pin_code"  value="205264"  />
+
+    </bean>
+
+    <bean class="com.edusol.Student"  id="stdId">
+        <property name="rollNo"  value="404"   />
+        <property name="name"  value="Amit"   />
+        <property name="address"  ref="addrId"   />
+
+
+    </bean>
+
+</beans>
